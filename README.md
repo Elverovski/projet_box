@@ -59,6 +59,7 @@ Le système fonctionne avec **deux modes principaux** :
 ---
 
 ## 🗂️ Structure des fichiers
+```
 project_box/
 │── main.py # Programme principal
 │── rgb.py # Gestion des LED RGB
@@ -67,7 +68,8 @@ project_box/
 │── client_udp.py # Client UDP pour envoyer des commandes
 │── crowd.mp3 # Son foule
 │── romantic.mp3 # Son romantique
-│── smash.mp3 # Son d’introduction
+│── smash.mp3 # Son d’introductio
+```
 
 ---
 
